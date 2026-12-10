@@ -1,6 +1,6 @@
 cask "dingcode" do
-  version "0.1.2"
-  sha256 "ae1df8d7b908827d6c5ad75ca2147da6acfcea4310f7bbac1e6e5f706cd53f9b"
+  version "0.1.3"
+  sha256 "d18885b4db6600d02ebf220e72bda17b677bad129d2d5e67f81e1264322a6227"
 
   url "https://github.com/hoverwr-bit/DingCode/releases/download/v#{version}/DingCode-mac.zip"
   name "DingCode"
