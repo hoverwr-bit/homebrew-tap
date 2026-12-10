@@ -1,6 +1,6 @@
 cask "dingwatch" do
-  version "1.1.0"
-  sha256 "763bcc398d0be07314f1256ddbe04048b544e74834a89b6077228882bb8ce61b"
+  version "1.2.0"
+  sha256 "96f4b6847803ad37a62a69ef7813b7b94a40041ac494429aca678c79f80ffdd3"
 
   url "https://github.com/hoverwr-bit/DingWatch/releases/download/v#{version}/DingWatch-mac.zip"
   name "DingWatch"
